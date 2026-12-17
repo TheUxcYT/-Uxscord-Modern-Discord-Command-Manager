@@ -1,23 +1,7 @@
-مشکل از اینه که توی GitHub یه اشتباه تایپی کوچیک داری و اون خط `[/Version]` یا خط مربوط به بج‌ها توی خط اول شکسته شده.
-
-الان توی اسکرین‌شاتت این خط اینجوریه:
-```markdown
-[![Version](https://img.shields.io/badge/version-1.0.0-5865F2?style=for-the-badge)](https://github.com/
-```
-وسط لینک `github.com/` شکسته شده (چون موقع کپی پیست یا ادیت، یه Enter وسطش خورده).
-
-### راه حل سریع
-
-کل محتوای فایل `README.md` توی گیت‌هاب رو پاک کن و این نسخه **کاملاً تمیز و بدون شکستگی خط** رو کپی/پیست کن:
-
 ```markdown
 # 🎨 Uxscord
 
 > **Modern and clean plugin for manage slash discord command.**
-
-[![Version](https://img.shields.io/badge/version-1.0.0-5865F2?style=for-the-badge)](https://github.com/TheUxcYT/Uxscord-Modern-Discord-Command-Manager)
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.9-3AB34A?style=for-the-badge)](https://papermc.io)
-[![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net)
 
 ---
 
@@ -32,33 +16,6 @@
 - 🛡️ **Cooldown Support** — Optional anti-spam cooldown
 - 🎮 **1.21.9 Support** — Built for the latest Paper/Spigot versions
 - 🧩 **Lightweight** — No dependencies, no bloat, no comments
-
----
-
-## 📸 Preview
-
-### 🖥️ GUI Mode
-
-```text
-╔══════════════════════════════════════╗
-║   Discord                            ║
-║                                      ║
-║   ┌───┬───┬───┬───┬───┬───┬───┐      ║
-║   │ ░ │ ░ │ ░ │ ░ │ ░ │ ░ │ ░ │      ║
-║   ├───┼───┼───┼───┼───┼───┼───┤      ║
-║   │ ░ │ ░ │ ░ │ 🎯│ ░ │ ░ │ ░ │      ║
-║   ├───┼───┼───┼───┼───┼───┼───┤      ║
-║   │ ░ │ ░ │ ░ │ ░ │ ░ │ ░ │ ░ │      ║
-║   └───┴───┴───┴───┴───┴───┴───┘      ║
-╚══════════════════════════════════════╝
-```
-
-### 💬 Message Mode
-
-```text
-  ➤ ActionBar: Discord link send to chat!
-  ➤ Chat:      Discord: Click To Join
-```
 
 ---
 
@@ -118,39 +75,19 @@ message-mode:
 
 ---
 
-## 🛠️ Build from Source
-
-```bash
-git clone https://github.com/TheUxcYT/Uxscord-Modern-Discord-Command-Manager.git
-cd Uxscord-Modern-Discord-Command-Manager
-mvn clean package
-```
-
-The compiled JAR will be located at `target/Uxscord-1.0.0.jar`.
-
-Or use the generator:
-
-```bash
-node file-gen.js
-mvn clean package
-```
-
----
-
 ## 🌈 MiniMessage Tags
 
 Uxscord supports all MiniMessage tags:
 
-| Tag | Description |
-|-----|-------------|
-| `<shadow:#000000:1>text</shadow>` | Drop shadow |
-| `<sprite:minecraft:items/compass_00>` | Sprite icons |
-| `<gradient:#5865F2:#FFFFFF>text</gradient>` | Gradient colors |
-| `<click:open_url:'link'>text</click>` | Clickable actions |
-| `<hover:show_text:'text'>text</hover>` | Hover tooltips |
+- `<shadow:#000000:1>text</shadow>` — Drop shadow
+- `<sprite:minecraft:items/compass_00>` — Sprite icons
+- `<gradient:#5865F2:#FFFFFF>text</gradient>` — Gradient colors
+- `<click:open_url:'link'>text</click>` — Clickable actions
+- `<hover:show_text:'text'>text</hover>` — Hover tooltips
 
 ---
 
 ## 🧑‍💻 Author
 
 **UxcYT**
+```
