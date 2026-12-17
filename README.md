@@ -3,7 +3,6 @@
 
 > **Modern and clean plugin for manage slash discord command.**
 
-[![Version](https://img.shields.io/badge/version-1.0.0-5865F2?style=for-the-badge)](https://github.com/UxcYT/Uxscord)
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.9-3AB34A?style=for-the-badge)](https://papermc.io)
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://adoptium.net)
 
