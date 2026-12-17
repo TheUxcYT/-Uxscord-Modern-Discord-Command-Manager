@@ -1,0 +1,20 @@
+discord-link: "https://discord.gg/yourinvite"
+display-mode: "message"
+title-cooldown: false
+gui:
+  title: "<shadow:#000000:1><gradient:#5865F2:#FFFFFF>Discord</gradient></shadow>"
+  size: 27
+  open-title: "<shadow:#000000:1>&7Discord link send to chat!</shadow>"
+  filler:
+    material: "GRAY_STAINED_GLASS_PANE"
+    name: "<shadow:#111111:1>&8 </shadow>"
+  head:
+    slot: 13
+    material: "PLAYER_HEAD"
+    name: "<sprite:minecraft:items/compass_00><shadow:#5865F2:1> <gradient:#5865F2:#FFFFFF>Click To Join Discord</gradient></shadow>"
+    lore:
+      - "<shadow:#222222:1>&7Click to open the Discord link</shadow>"
+      - "<shadow:#5865F2:1>&9%link%</shadow>"
+message-mode:
+  title: "<shadow:#000000:1>&7Discord link send to chat!</shadow>"
+  chat-message: "<click:open_url:'%link%'><hover:show_text:'<sprite:minecraft:items/compass_00><shadow:#00FFAA:1>&bClick To Join</shadow>'><shadow:#222222:1>&7Discord: </shadow><shadow:#5865F2:1>&9%link%</shadow></hover></click>"
