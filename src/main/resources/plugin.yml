@@ -1,0 +1,13 @@
+name: Uxscord
+version: 1.0.0
+main: ir.uxcyt.uxscord.Uxscord
+api-version: '1.21'
+author: UxcYT
+description: Modern and clean plugin for manage slash discord command.
+
+commands:
+  discord:
+    description: Send Discord link to chat or open GUI
+    usage: /discord
+    aliases:
+      - uxscord
